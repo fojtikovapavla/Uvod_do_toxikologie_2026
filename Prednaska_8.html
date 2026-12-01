@@ -216,6 +216,7 @@
   .box-title .chip{ font-size:16px; }
 
   @media (prefers-reduced-motion: reduce){ .slide, .navbtn, #progress-fill{ transition:none !important; } }
+  .src{ margin:14px 0 0 0; font-family:var(--mono); font-size:16px; color:var(--ink-soft); line-height:1.5; }
 </style>
 </head>
 <body>
@@ -291,14 +292,15 @@ slide('title','Titulní strana', `
 slide('outline','Osnova', `
   <div class="slide-inner">
     <p class="eyebrow">Obsah přednášky</p>
-    <h2 class="headline">Dvě velké části, šest tematických celků</h2>
+    <h2 class="headline">Dvě velké části, sedm tematických celků</h2>
     <div class="grid-3">
       <div class="box blue"><div class="box-title">1 · Nervová soustava jako cíl</div><p>Zranitelnost neuronu, hematoencefalická bariéra, pět mechanismů</p></div>
       <div class="box red"><div class="box-title">2 · Přímé poškození neuronu</div><p>Hexan, těžké kovy, methylrtuť, Minamata</p></div>
       <div class="box amber"><div class="box-title">3 · Zásah do synaptického přenosu</div><p>Agonisté a antagonisté, iontové kanály, inhibice AChE</p></div>
       <div class="box violet"><div class="box-title">4 · Bojové látky</div><p>Látky G, V a A jako případová studie inhibice AChE</p></div>
-      <div class="box green"><div class="box-title">5 · Karcinogeneze</div><p>Iniciace, promoce, progrese; genotoxické a negenotoxické mechanismy</p></div>
-      <div class="box grey"><div class="box-title">6 · Kvantifikace a klasifikace</div><p>Jednotkové riziko, IARC a CLP, práce s databázemi</p></div>
+      <div class="box blue"><div class="box-title">5 · Brainrot: kritické hodnocení</div><p>Pojem, kvalita důkazů, souvislosti, mechanismus, kritéria toxicity</p></div>
+      <div class="box green"><div class="box-title">6 · Karcinogeneze</div><p>Iniciace, promoce, progrese; genotoxické a negenotoxické mechanismy</p></div>
+      <div class="box grey"><div class="box-title">7 · Kvantifikace a klasifikace</div><p>Jednotkové riziko, IARC a CLP, práce s databázemi</p></div>
     </div>
     <p class="footer-note">Součástí jsou čtyři úkoly (A–D), kontrolní kvízy a diskuse. Doporučuji kalkulačku a přístup k internetu.</p>
   </div>
@@ -1564,6 +1566,197 @@ slide('ukolB-res3','Úkol B – závěr', `
 `);
 
 /* =====================================================================
+   NAVÁZÁNÍ · SHRNUTÍ NEUROTOXICITY (začátek druhé přednášky)
+   ===================================================================== */
+slide('neuro-shrnuti','Shrnutí neurotoxicity', `
+  <div class="slide-inner">
+    <p class="eyebrow">Navázání · shrnutí neurotoxicity</p>
+    <h2 class="headline">Neurotoxicita: co si z první části odnést</h2>
+    <div class="grid-3">
+      <div class="box blue"><div class="box-title">Proč je cíl zranitelný</div><p>Nervová soustava je <strong>cílový orgán bez hranic</strong>. Zralé neurony se většinou nedělí, mozek spotřebuje přibližně 20 % klidové spotřeby kyslíku a poškození proto může být nevratné.</p><p>O působení v <strong>CNS</strong> rozhoduje průchod hematoencefalickou bariérou; periferní nerv má bariéru slabší.</p></div>
+      <div class="box red"><div class="box-title">Pět úrovní zásahu</div><p><strong>① Přímé poškození neuronu</strong> mění strukturu a bývá nevratné (hexan, kovy, methylrtuť).</p><p><strong>②–⑤ Zásah do přenosu signálu</strong> mění funkci a může být vratný: dostupnost mediátoru, jeho odbourávání, iontové kanály a receptory.</p></div>
+      <div class="box amber"><div class="box-title">Inhibitory AChE</div><p>Karbamáty inhibují enzym <strong>vratně</strong>, organofosfáty <strong>nevratně</strong>. O účinnosti léčby rozhoduje rychlost stárnutí enzymu.</p><p>Atropin řeší muskarinovou složku, oxim obnovuje enzym, diazepam tlumí křeče.</p></div>
+    </div>
+    <div class="box violet mt"><div class="box-title">Pravidlo pro další téma</div><p>Symptomatologie sama o sobě k určení mechanismu nestačí: <strong>táž porucha funkce může mít různé příčiny</strong>. Při hodnocení vždy rozlišujeme, co bylo <strong>změřeno</strong>, co je <strong>statisticky spojeno</strong> a co je pouze <strong>předpokládaný mechanismus</strong>.</p></div>
+    <div class="abbr"><span class="lbl">ZKRATKY</span><b>CNS</b> = centrální nervová soustava · <b>AChE</b> = acetylcholinesteráza · <b>stárnutí enzymu</b> = přechod fosforylovaného enzymu na formu s nevratnou vazbou, u níž je oxim neúčinný</div>
+  </div>
+`);
+
+slide('brainrot-pojem','Brainrot: odkud pojem pochází', `
+  <div class="slide-inner">
+    <p class="eyebrow">Brainrot · pojem</p>
+    <h2 class="headline">Brainrot: odkud pojem pochází</h2>
+    <div class="grid-2">
+      <div class="box blue"><div class="box-title">Slovo roku 2024</div><p>Oxford University Press zvolilo <strong>brain rot</strong> slovem roku 2024. Definice: <strong>domnělé zhoršení duševního nebo intelektuálního stavu</strong>, zejména jako následek nadměrné konzumace materiálu (dnes hlavně online obsahu), který je považován za triviální či nenáročný.</p></div>
+      <div class="box amber"><div class="box-title">Starší původ</div><p>Pojem se objevuje už u H. D. Thoreaua (<em>Walden</em>, 1854), bez souvislosti s technologiemi. Označuje postupný úpadek schopnosti kriticky myslet a soustředit se.</p></div>
+    </div>
+    <div class="box green mt"><div class="box-title">Co se jím dnes popisuje</div><p>Uváděné projevy: hodiny strávené u obrazovky, úzkost při odloučení od mobilního telefonu a oslabená schopnost věnovat pozornost hodnotným činnostem. Související chování: <strong>doomscrolling</strong>, tedy nutkavé procházení obsahu zaměřeného na negativní informace.</p></div>
+    <p class="src">Zdroj: Yousef a kol. (2025)</p>
+  </div>
+`);
+slide('brainrot-diagnoza','Brainrot: od populárního pojmu k odbornému', `
+  <div class="slide-inner">
+    <p class="eyebrow">Brainrot · pojem a odborný konstrukt</p>
+    <h2 class="headline">Od populárního pojmu k odbornému</h2>
+    <div class="grid-2">
+      <div class="box red"><div class="box-title">Brainrot: populární pojem</div><ul class="plain"><li><strong>není formálně uznaný zdravotní stav</strong></li><li>v odborné rešerši z let 2023 a 2024 se doslovně nevyskytl; literatura píše o nadměrném čase u obrazovky, digitální závislosti, kognitivním poklesu</li><li>„digitální anhedonie“ je autorský návrh pojmu, není v DSM-5 ani ICD-11</li></ul></div>
+      <div class="box green"><div class="box-title">Odborný konstrukt: problematické používání sociálních sítí (PSMU)</div><ul class="plain"><li>trvalá ztráta kontroly nad používáním</li><li>převaha nad jinými zájmy a činnostmi</li><li>negativní důsledky a pokračování navzdory nim</li><li>trvání nejméně 12 měsíců</li></ul></div>
+    </div>
+    <div class="box blue mt"><div class="box-title">Intenzivní není totéž co problematické</div><p>Návrh kritérií pochází od evropské sítě pro problematické užívání internetu; oficiální diagnostická kritéria PSMU zatím neexistují. <strong>Intenzivní používání sociálních sítí samo o sobě nemá zjevné negativní důsledky</strong> a může mít i pozitivní roli (budování sociálních vazeb).</p></div>
+    <div class="abbr"><span class="lbl">ZKRATKY</span><b>PSMU</b> = problematické používání sociálních sítí (z angl. problematic social media use) · <b>DSM-5</b> = Diagnostický a statistický manuál duševních poruch · <b>ICD-11</b> = Mezinárodní klasifikace nemocí, 11. revize</div>
+    <p class="src">Zdroj: Yousef a kol. (2025); Lakhan (2025); Tereshchenko (2023)</p>
+  </div>
+`);
+slide('brainrot-zdroje','Brainrot: jak číst zdroje', `
+  <div class="slide-inner">
+    <p class="eyebrow">Brainrot · kvalita důkazů</p>
+    <h2 class="headline">Jak číst zdroje: tři typy textů</h2>
+    <table class="data-table">
+      <tr><th></th><th>Yousef a kol. (2025)</th><th>Lakhan (2025)</th><th>Tereshchenko (2023)</th></tr>
+      <tr class="c1"><td><strong>Typ textu</strong></td><td>rychlý přehled; 35 prací z let 2023 a 2024</td><td>editorial (názorový text); 4 reference</td><td>narativní přehled (minireview), externě recenzovaný</td></tr>
+      <tr class="c2"><td><strong>Obor autorů</strong></td><td>vzdělávání a vzdělávací technologie</td><td>neurologie; autor vyvíjí terapeutické aplikace</td><td>dětské fyzické a duševní zdraví; jeden autor</td></tr>
+      <tr class="c3"><td><strong>Střet zájmů</strong></td><td>neuveden</td><td>zaměstnání a akcie ve firmě Click Therapeutics</td><td>neuveden</td></tr>
+      <tr class="c4"><td><strong>Metoda</strong></td><td>analýza četnosti pojmů; zjednodušené hodnocení kvality</td><td>žádná vlastní data; argumentace</td><td>vyhledávání v databázích popsáno; kritéria výběru a hodnocení kvality neuvedena</td></tr>
+      <tr class="c1"><td><strong>K čemu se hodí</strong></td><td>k definici jevu a přehledu projevů</td><td>k formulaci hypotézy</td><td>k přehledu nálezů a vymezení mezer</td></tr>
+    </table>
+    <div class="abbr"><span class="lbl">POJMY</span><b>rychlý přehled</b> = přehled, který zjednodušuje některé kroky systematického přehledu · <b>editorial</b> = krátký názorový text · <b>narativní přehled</b> = přehled bez předem stanovené systematické metodiky</div>
+    <p class="src">Zdroj: Yousef a kol. (2025); Lakhan (2025); Tereshchenko (2023)</p>
+  </div>
+`);
+slide('brainrot-slabiny','Brainrot: slabá místa zdrojů', `
+  <div class="slide-inner">
+    <p class="eyebrow">Brainrot · kvalita důkazů</p>
+    <h2 class="headline">Slabá místa zdrojů a pravidlo čtení</h2>
+    <div class="grid-3">
+      <div class="box amber"><div class="box-title">Yousef a kol. (2025)</div><ul class="plain"><li>četnost slova v textech se vykládá jako trend jevu</li><li>údaje v textu a v Tabulce 1 se liší (digitální závislost: 71 % v textu, 33 z 35 článků v tabulce)</li><li>údaj o 6,5 hodiny online denně odkazuje na práci o ekonomických přínosech internetu pro pěstitele pšenice</li></ul></div>
+      <div class="box red"><div class="box-title">Lakhan (2025)</div><ul class="plain"><li>tvrzení o podaktivaci prefrontální kůry bez přímé citace</li><li>citovaná studie má v názvu „amygdala-striatal but <em>not</em> with prefrontal morphology“</li><li>„digitální anhedonie“ je vlastní pojem autora</li></ul></div>
+      <div class="box blue"><div class="box-title">Tereshchenko (2023)</div><ul class="plain"><li>většina studií se týká počítačových her a obecné internetové závislosti</li><li>autor sám uvádí, že sociální sítě se od her významně liší</li><li>replikační studie na velkých souborech chybějí</li></ul></div>
+    </div>
+    <div class="box green mt"><div class="box-title">Pravidlo čtení</div><p><strong>Četnost slova není měřením účinku</strong>, názor odborníka není důkazem příčinné souvislosti a nález u jiné závislosti není automaticky nálezem u sociálních sítí. Silnější podklady: longitudinální a randomizované studie, systematické přehledy a metaanalýzy.</p></div>
+    <p class="src">Zdroj: Yousef a kol. (2025); Lakhan (2025); Tereshchenko (2023)</p>
+  </div>
+`);
+slide('brainrot-souvislosti','Brainrot: kdo je postižen a s čím se pojí', `
+  <div class="slide-inner">
+    <p class="eyebrow">Brainrot · souvislosti</p>
+    <h2 class="headline">Kdo je postižen a s čím se problém pojí</h2>
+    <div class="grid-2">
+      <div class="box blue"><div class="box-title">Výskyt (PSMU)</div><p>U dospívajících v 29 evropských zemích je průměrná prevalence <strong>7,4 %</strong>; podle systematického přehledu se v různých regionech pohybuje v rozpětí <strong>5 až 26 %</strong>.</p><p>Výsledek závisí na dotazníku: Bergenská škála je kritizována, že dostatečně nerozlišuje intenzivní a patologické používání.</p></div>
+      <div class="box amber"><div class="box-title">Související potíže</div><p>Nejsilněji se s internetovou závislostí pojí <strong>deprese a ADHD</strong>. U PSMU metaanalýzy uvádějí mírnou souvislost s depresí, úzkostí a stresem a slabou negativní souvislost se spokojeností se životem a sebehodnocením.</p></div>
+    </div>
+    <div class="box green mt"><div class="box-title">Poučení pro čtení dat</div><p>Autor uvádí depresi a úzkost mezi rizikové faktory, ale <strong>samotná souvislost neurčuje směr vztahu</strong>: porucha nálady může být příčinou, následkem i projevem společného činitele. Souvislost je jiná kategorie než příčina, což odpovídá pravidlu ze slidu o shrnutí neurotoxicity.</p></div>
+    <div class="abbr"><span class="lbl">ZKRATKY</span><b>ADHD</b> = porucha pozornosti s hyperaktivitou · <b>prevalence</b> = podíl osob s jevem v dané populaci a době</div>
+    <p class="src">Zdroj: Tereshchenko (2023)</p>
+  </div>
+`);
+slide('brainrot-vnimavost','Brainrot: individuální vnímavost', `
+  <div class="slide-inner">
+    <p class="eyebrow">Brainrot · souvislosti</p>
+    <h2 class="headline">Individuální vnímavost: role genů</h2>
+    <div class="grid-2">
+      <div class="box blue"><div class="box-title">Studie na dvojčatech</div><p>Ukazují <strong>vrozenou složku</strong> problematického používání internetu. Odhady se v různých kohortách pohybují od 19 do 86 %; studie jsou omezeny velikostí souborů a etnickými a geografickými rozdíly.</p><p>Konkrétní geny zapojené do této dědičnosti identifikovány nebyly.</p></div>
+      <div class="box amber"><div class="box-title">Kandidátní geny</div><p>Malé pilotní studie zkoumaly polymorfismy asi devíti genů (mj. dopaminového receptoru D2, COMT a serotoninového transportéru). Výsledky jsou <strong>rozporné</strong>; souvislost s přenosem dopaminu na úrovni DRD2 zatím <strong>nelze spolehlivě stanovit</strong>.</p></div>
+    </div>
+    <div class="box red mt"><div class="box-title">Co chybí</div><p>Všechny dosud známé studie genetických asociací se týkají závislosti na hrách nebo (méně často) obecné internetové závislosti. Pro <strong>sociální sítě nebyla publikována žádná</strong>.</p></div>
+    <div class="box green mt"><div class="box-title">Analogie v toxikologii</div><p>Individuální vnímavost určují i geny u cizorodých látek: polymorfismus N-acetyltransferázy ovlivňuje vnímavost k arylaminům (probereme u karcinogenů).</p></div>
+    <p class="src">Zdroj: Tereshchenko (2023)</p>
+  </div>
+`);
+slide('brainrot-model','Brainrot: model odměna a kontrola', `
+  <div class="slide-inner">
+    <p class="eyebrow">Brainrot · mechanismus</p>
+    <h2 class="headline">Model: odměnový okruh a prefrontální kontrola</h2>
+    <div class="diagram-box">
+      <svg viewBox="0 0 1000 300" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+        <rect x="20" y="20" width="330" height="120" rx="14" fill="#FDF3E1" stroke="#D9AE62" stroke-width="2.5"/>
+        <text x="185" y="60" font-size="23" font-weight="bold" text-anchor="middle" fill="#8F5D14">Odměnový okruh</text>
+        <text x="185" y="90" font-size="19" text-anchor="middle" fill="#1E2019">limbický systém, striatum</text>
+        <text x="185" y="116" font-size="19" text-anchor="middle" fill="#1E2019">dopamin, vyhledávání odměny</text>
+        <rect x="650" y="20" width="330" height="120" rx="14" fill="#EAF2F8" stroke="#7FA3BF" stroke-width="2.5"/>
+        <text x="815" y="60" font-size="23" font-weight="bold" text-anchor="middle" fill="#233C4E">Prefrontální kontrola</text>
+        <text x="815" y="90" font-size="19" text-anchor="middle" fill="#1E2019">prefrontální kůra</text>
+        <text x="815" y="116" font-size="19" text-anchor="middle" fill="#1E2019">inhibice, rozhodování</text>
+        <line x1="640" y1="80" x2="372" y2="80" stroke="#5E8BAA" stroke-width="5"/><path d="M382 68 L360 80 L382 92 Z" fill="#5E8BAA"/>
+        <text x="500" y="66" font-size="20" font-weight="bold" text-anchor="middle" fill="#233C4E">brzdí</text>
+        <text x="500" y="115" font-size="18" text-anchor="middle" fill="#5A5D51">nerovnováha = slabší kontrola</text>
+        <text x="20" y="182" font-size="19" font-weight="bold" fill="#1E2019">Doba zrání (schéma, nikoli měřítko; čas jde zleva doprava)</text>
+        <text x="20" y="214" font-size="18" fill="#8F5D14">odměnový okruh</text>
+        <rect x="200" y="198" width="340" height="22" rx="6" fill="#D9AE62"/>
+        <text x="20" y="254" font-size="18" fill="#233C4E">prefrontální kůra</text>
+        <rect x="200" y="238" width="440" height="22" rx="6" fill="#7FA3BF"/>
+        <line x1="545" y1="190" x2="545" y2="270" stroke="#9C3B2E" stroke-width="3" stroke-dasharray="6 5"/>
+        <text x="555" y="288" font-size="18" font-weight="bold" fill="#9C3B2E">dospívání</text>
+        <line x1="690" y1="209" x2="760" y2="209" stroke="#8A8C7E" stroke-width="3"/><text x="768" y="215" font-size="17" fill="#5A5D51">odměnový okruh dozrává dříve</text>
+        <line x1="690" y1="249" x2="760" y2="249" stroke="#8A8C7E" stroke-width="3"/><text x="768" y="255" font-size="17" fill="#5A5D51">prefrontální kůra později</text>
+      </svg>
+    </div>
+    <div class="grid-2 mt">
+      <div class="box amber"><div class="box-title">Hypotéza</div><p>Model <strong>I-PACE</strong> vysvětluje závislé chování nerovnováhou mezi odměnovým okruhem a prefrontální kontrolou. Uvádí se, že prefrontální kůra v dospívání zraje později než limbický systém, což může vést k slabší inhibici a vyšší impulzivitě.</p></div>
+      <div class="box blue"><div class="box-title">Souvislost s přednáškou</div><p>Jde o <strong>zásah do přenosu signálu</strong> (dostupnost mediátoru a receptory, slidy o synaptickém přenosu), ne o poškození neuronu. Model byl studován u hazardu a hraní; pro sociální sítě existují jen dílčí nálezy.</p></div>
+    </div>
+    <div class="abbr"><span class="lbl">POJMY</span><b>I-PACE</b> = model vzniku závislého chování (Interaction of Person-Affect-Cognition-Execution) · <b>striatum</b> = část bazálních ganglií, součást odměnového systému</div>
+    <p class="src">Zdroj: Tereshchenko (2023)</p>
+  </div>
+`);
+slide('brainrot-nalezy','Brainrot: co bylo nalezeno a co chybí', `
+  <div class="slide-inner">
+    <p class="eyebrow">Brainrot · mechanismus</p>
+    <h2 class="headline">Co bylo nalezeno a co chybí</h2>
+    <div class="flow">
+      <div class="step s-green"><b>Popsáno</b>závislost na hrách a obecná internetová závislost</div>
+      <div class="arr">→</div>
+      <div class="step s-amber"><b>Hypotéza</b>přenos na sociální sítě</div>
+      <div class="arr">→</div>
+      <div class="step s-red"><b>Nedoloženo</b>mechanismus brainrotu</div>
+    </div>
+    <div class="grid-2 mt">
+      <div class="box green"><div class="box-title">Nálezy u závislostí</div><ul class="plain"><li>zvýšené uvolňování dopaminu a současně <strong>snížená dostupnost dopaminových receptorů ve striatu</strong></li><li>změněná aktivita oblastí odměny a snížená hustota šedé hmoty, mj. prefrontálně</li><li>zhoršená inhibiční kontrola bez ohledu na obsah (metaanalýza 40 studií)</li><li>narušený metabolismus dopaminu, serotoninu a opioidů jako u látkových závislostí</li></ul></div>
+      <div class="box red"><div class="box-title">U sociálních sítí chybí</div><ul class="plain"><li>většina studií se týká <strong>počítačových her</strong> nebo obecné závislosti</li><li>zobrazovací studie k PSMU existují, ale hledání společných mechanismů s jinými závislostmi dalo <strong>rozporné výsledky</strong> (prefrontální kůra)</li><li>neuropeptidy a genetika nebyly téměř zkoumány</li><li>příčinný vztah nebyl doložen</li></ul></div>
+    </div>
+    <div class="abbr"><span class="lbl">POJMY</span><b>dostupnost receptorů</b> = ukazatel měřený zobrazovací metodou, nikoli přímý počet receptorů · <b>neuropeptidy</b> = signální molekuly neuronů, např. oxytocin</div>
+    <p class="src">Zdroj: Tereshchenko (2023)</p>
+  </div>
+`);
+slide('brainrot-toxicita','Brainrot: je to neurotoxicita?', `
+  <div class="slide-inner">
+    <p class="eyebrow">Brainrot · toxikologické hodnocení</p>
+    <h2 class="headline">Je brainrot neurotoxicita? Kritéria klasické toxikologie</h2>
+    <table class="data-table">
+      <tr><th>Kritérium</th><th>Klasický neurotoxin (hexan, methylrtuť)</th><th>Brainrot (podle použitých podkladů)</th></tr>
+      <tr class="c1"><td><strong>Expozice</strong></td><td>identifikovatelná látka, zdroj a cesta vstupu</td><td>čas u obrazovky a druh obsahu; kritéria existují pro PSMU, ne pro brainrot</td></tr>
+      <tr class="c2"><td><strong>Mechanismus</strong></td><td>popsán na molekulární úrovni (hexan: 2,5-hexandion zesíťuje neurofilamenta)</td><td>hypotézy převzaté ze závislostí; u sociálních sítí nedoloženo</td></tr>
+      <tr class="c3"><td><strong>Nález</strong></td><td>poškození neuronu (axonopatie) a klinický obraz</td><td>funkční potíže; změny u závislostí popsány hlavně při hraní her, poškození neuronu popsáno není</td></tr>
+      <tr class="c4"><td><strong>Příčinná souvislost</strong></td><td>doložena (např. Minamata)</td><td>nedoložena; jde o souvislosti a rizikové faktory</td></tr>
+      <tr class="c1"><td><strong>Vratnost</strong></td><td>přímé poškození neuronu bývá nevratné; periferní axony se mohou obnovit</td><td>tvrzena v editorialu bez citace</td></tr>
+    </table>
+    <p class="src">Zdroj: Yousef a kol. (2025); Lakhan (2025); Tereshchenko (2023)</p><p class="src">Levý sloupec: slidy o hexanu a methylrtuti v této přednášce.</p>
+  </div>
+`);
+slide('brainrot-zaver','Brainrot: závěr hodnocení', `
+  <div class="slide-inner">
+    <p class="eyebrow">Brainrot · toxikologické hodnocení</p>
+    <h2 class="headline">Závěr hodnocení a co by bylo třeba prokázat</h2>
+    <div class="grid-2">
+      <div class="box amber"><div class="box-title">Závěr hodnocení</div><p>V použitých podkladech <strong>nejsou splněna kritéria</strong>, kterými v toxikologii prokazujeme neurotoxický účinek. To neznamená, že potíže neexistují: znamená to, že <strong>dosud nejsou doloženy jako toxický účinek</strong>.</p></div>
+      <div class="box blue"><div class="box-title">Použití pojmu</div><p>Digitální přetížení není <strong>xenobiotikum</strong>, a proto lze toxikologické kategorie (dávka, biotransformace, eliminace) použít jen <strong>přeneseně</strong>. Pojem „toxický“ je zde metaforou, nikoli výsledkem hodnocení.</p></div>
+    </div>
+    <div class="box green mt"><div class="box-title">Co by bylo třeba</div><ul class="plain"><li>studie přímo ověřeného <strong>PSMU</strong>, ne obecné internetové závislosti</li><li>zohlednění obsahu, zařízení a technologií i stability příznaků v čase</li><li>replikační studie na velkých souborech</li></ul></div>
+    <div class="abbr"><span class="lbl">POJMY</span><b>xenobiotikum</b> = cizorodá látka v organismu · <b>PSMU</b> = problematické používání sociálních sítí</div>
+    <p class="src">Zdroj: Tereshchenko (2023); Yousef a kol. (2025); Lakhan (2025)</p>
+  </div>
+`);
+slide('brainrot-diskuse','Brainrot: diskuse', `
+  <div class="slide-inner">
+    <p class="eyebrow">Brainrot · diskuse</p>
+    <h2 class="headline">Diskuse: tři otázky k závěru tématu</h2>
+    <div class="box blue"><div class="box-title"><span class="mechanism-number">1</span>Funkce, nebo struktura</div><p><strong>Jak byste v praxi odlišili změnu funkce vyvolanou podnětem od poškození neuronu?</strong></p><p class="hint">Připomeňte pět úrovní zásahu a rozdíl mezi změnou struktury a změnou signálu.</p></div>
+    <div class="box amber mt"><div class="box-title"><span class="mechanism-number">2</span>Kritéria</div><p><strong>Co by musela studie prokázat, aby bylo možné mluvit o „digitální neurotoxicitě“?</strong></p><p class="hint">Použijte kritéria z předchozích slidů: expozice, mechanismus, nález, příčinná souvislost, vratnost.</p></div>
+    <div class="box green mt"><div class="box-title"><span class="mechanism-number">3</span>Čtení zdrojů</div><p><strong>Jak čtete titulky typu „sociální sítě poškozují mozek“?</strong></p><p class="hint">Co je v titulku změřeno, co je pouhá asociace a o jaký typ zdroje se opírá?</p></div>
+    <p class="src">Zdroj: Yousef a kol. (2025); Lakhan (2025); Tereshchenko (2023)</p>
+  </div>
+`);
+
+/* =====================================================================
    5 · MUTAGENITA A KARCINOGENITA (≈ 30 min)
    ===================================================================== */
 slide('kanc-uvod','Karcinogeneze – úvod', `
@@ -1576,7 +1769,7 @@ slide('kanc-uvod','Karcinogeneze – úvod', `
       <div class="box red"><div class="box-title">Chemický princip</div><p>Většina chemických karcinogenů jsou <strong>elektrofilní</strong> látky nebo jejich metabolity. Vážou se na <strong>nukleofilní centra v bázích nukleových kyselin</strong> (zejména N7 a O6 guaninu) za vzniku <strong>aduktů DNA</strong>. Neopravený adukt se při replikaci stává zdrojem mutace.</p></div>
     </div>
     <div class="box amber mt"><div class="box-title">Dvě důležité výhrady</div><p><strong>Ne každá látka reagující s DNA je karcinogenní</strong> – záleží na tom, zda je zasažen kritický gen a zda buňka přežije. <strong>A naopak existuje významná skupina karcinogenů, které s DNA nereagují vůbec.</strong> K tomuto rozdělení se vrátíme, protože má zásadní důsledky pro stanovení limitů.</p></div>
-    <div class="abbr"><span class="lbl">POJMY</span><b>elektrofil</b> = částice s nedostatkem elektronů, vyhledávající centra s jejich přebytkem · <b>adukt DNA</b> = produkt kovalentní vazby cizorodé molekuly na bázi DNA</div>
+    <div class="abbr"><span class="lbl">POJMY</span><b>elektrofil</b> = částice s nedostatkem elektronů, vyhledávající centra s jejich přebytkem · <b>adukt DNA</b> = produkt kovalentní vazby cizorodé molekuly na bázi DNA · <b>léze DNA</b> = jakékoli poškození struktury DNA, např. adukt, oxidovaná báze, úsek bez báze nebo zlom řetězce</div>
   </div>
 `);
 
@@ -1587,7 +1780,7 @@ slide('stadia','Tři fáze karcinogeneze', `
     <div class="flow">
       <div class="step s-red"><b>1 · Iniciace</b>Poškození DNA se při replikaci může zafixovat jako mutace</div>
       <div class="arr">→</div>
-      <div class="step s-amber"><b>2 · Promoce</b>Pomnožení iniciované buňky; fáze může být vratná</div>
+      <div class="step s-amber"><b>2 · Promoce</b>Množení iniciované buňky; fáze může být vratná</div>
       <div class="arr">→</div>
       <div class="step s-red"><b>3 · Progrese</b>Narůstající malignita, genetická nestabilita a invazivita</div>
     </div>
@@ -1603,12 +1796,419 @@ slide('iniciace','Iniciace', `
     <table class="data-table">
       <tr><th>Typ léze</th><th>Vznik</th><th>Osud</th></tr>
       <tr class="c1"><td><strong>Hydrolyticky labilní adukty</strong></td><td>alkylace báze, zpravidla na N7 guaninu</td><td>pozměněná báze se z řetězce odštěpí, vzniká <strong>apurinní místo</strong>, tedy úsek bez báze</td></tr>
-      <tr class="c2"><td><strong>Chemicky stálé adukty</strong></td><td>objemné adukty, např. diolepoxidů polycyklických uhlovodíků</td><td>mohou být odstraněny <strong>excizní reparací</strong>; jsou-li opraveny chybně, vzniká mutace</td></tr>
-      <tr class="c3"><td><strong>Křížové vazby</strong></td><td>bifunkční alkylační činidla (yperit) váží dvě místa současně</td><td>kovalentní propojení dvou míst téhož nebo obou vláken; blokuje replikaci</td></tr>
-      <tr class="c4"><td><strong>Oxidační poškození</strong></td><td>hydroxylový radikál a produkty peroxidace lipidů (ethenoadukty)</td><td>typickým produktem je <strong>8-oxoguanin</strong>; prokazatelný v tkáních, nádorových buňkách i v moči</td></tr>
+      <tr class="c2"><td><strong>Chemicky stálé adukty</strong></td><td>objemné adukty, např. diolepoxidů polycyklických uhlovodíků</td><td>mohou být odstraněny <strong>nukleotidovou excizní reparací</strong>; neopravený adukt může při replikaci vést ke vzniku mutace</td></tr>
+      <tr class="c3"><td><strong>Křížové vazby</strong></td><td>bifunkční alkylační činidla (yperit) váží dvě místa současně</td><td>kovalentní propojení dvou míst téhož vlákna nebo protilehlých vláken; blokuje postup replikace</td></tr>
+      <tr class="c4"><td><strong>Oxidační poškození</strong></td><td>hydroxylový radikál a produkty peroxidace lipidů (ethenoadukty)</td><td>typickým produktem je <strong>8-oxoguanin</strong>; prokazatelný v tkáních i nádorových buňkách; v moči se stanovují zejména produkty jeho opravy</td></tr>
     </table>
-    <div class="box blue mt"><p><strong>Nechemické iniciátory:</strong> UV záření vyvolává fotochemickou dimerizaci sousedních thyminů, ionizující záření způsobuje jedno- i dvouvláknové zlomy. Mechanismus se liší, výsledek je týž.</p></div>
-    <div class="box amber mt"><div class="box-title">Jak se z léze stane mutace</div><p>Léze sama ještě není mutace. Pokud není opravena <strong>před replikací</strong>, naruší komplementaritu bází: polymeráza zařadí do nově syntetizovaného vlákna nesprávný nukleotid a změna se tím <strong>fixuje</strong>. Teprve tehdy jde o mutaci. Je-li zasažen kritický gen, je buňka iniciována.</p></div>
+    <div class="box blue mt"><p><strong>Nechemické iniciátory:</strong> UV záření vyvolává fotochemickou dimerizaci sousedních pyrimidinů (typicky thyminů), ionizující záření způsobuje jedno- i dvouvláknové zlomy. Mechanismus i typ léze se liší, společné je poškození DNA.</p></div>
+    <div class="box amber mt"><div class="box-title">Jak se z léze stane mutace</div><p>Léze sama ještě není mutace. Pokud není opravena <strong>před replikací</strong>, může narušit komplementaritu bází: polymeráza může zařadit do nově syntetizovaného vlákna nesprávný nukleotid a po další replikaci se změna <strong>fixuje</strong>. Teprve tehdy jde o mutaci. Podrobněji na následujících slidech. Je-li zasažen kritický gen, je buňka iniciována.</p></div>
+  </div>
+`);
+
+slide('ini-mista','Iniciace: místa napadení DNA', `
+  <div class="slide-inner">
+    <p class="eyebrow">5 · Karcinogeneze · stadium 1 · kam se elektrofil váže</p>
+    <h2 class="headline">Nukleofilní místa bází ve velkém a malém žlábku DNA</h2>
+    <div class="diagram-box">
+      <svg viewBox="0 0 1000 300" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+        <line x1="35" y1="72" x2="35" y2="198" stroke="#9A9C8E" stroke-width="6" stroke-linecap="round"/>
+        <line x1="445" y1="72" x2="445" y2="198" stroke="#9A9C8E" stroke-width="6" stroke-linecap="round"/>
+        <line x1="35" y1="135" x2="75" y2="135" stroke="#9A9C8E" stroke-width="3"/>
+        <line x1="405" y1="135" x2="445" y2="135" stroke="#9A9C8E" stroke-width="3"/>
+        <circle cx="35" cy="135" r="15" fill="#fff" stroke="#8A8C7E" stroke-width="3"/><text x="35" y="141" font-size="16" text-anchor="middle" fill="#5A5D51">S</text>
+        <circle cx="445" cy="135" r="15" fill="#fff" stroke="#8A8C7E" stroke-width="3"/><text x="445" y="141" font-size="16" text-anchor="middle" fill="#5A5D51">S</text>
+        <rect x="75" y="100" width="150" height="70" rx="10" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="2.5"/><text x="150.0" y="148" font-size="36" font-weight="bold" text-anchor="middle" fill="#5A5D51" opacity=".55">G</text>
+        <rect x="305" y="100" width="100" height="70" rx="10" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="2.5"/><text x="355.0" y="148" font-size="36" font-weight="bold" text-anchor="middle" fill="#5A5D51" opacity=".55">C</text>
+        <line x1="225" y1="116" x2="305" y2="116" stroke="#8A8C7E" stroke-width="3" stroke-dasharray="6 5"/>
+        <line x1="225" y1="135" x2="305" y2="135" stroke="#8A8C7E" stroke-width="3" stroke-dasharray="6 5"/>
+        <line x1="225" y1="154" x2="305" y2="154" stroke="#8A8C7E" stroke-width="3" stroke-dasharray="6 5"/>
+        <circle cx="105" cy="100" r="18" fill="#EAF2F8" stroke="#5E8BAA" stroke-width="3"/><text x="105" y="106" font-size="16" font-weight="bold" text-anchor="middle" fill="#1E2019">C8</text>
+        <circle cx="150" cy="100" r="18" fill="#FBECE9" stroke="#C4695A" stroke-width="3"/><text x="150" y="106" font-size="16" font-weight="bold" text-anchor="middle" fill="#1E2019">N7</text>
+        <circle cx="205" cy="100" r="18" fill="#F0F1EA" stroke="#8A8C7E" stroke-width="3"/><text x="205" y="106" font-size="16" font-weight="bold" text-anchor="middle" fill="#1E2019">O6</text>
+        <circle cx="205" cy="170" r="18" fill="#FDF3E1" stroke="#D9AE62" stroke-width="3"/><text x="205" y="176" font-size="16" font-weight="bold" text-anchor="middle" fill="#1E2019">N2</text>
+        <path d="M75 62 V54 H405 V62" fill="none" stroke="#5E8BAA" stroke-width="3"/>
+        <text x="240" y="38" font-size="20" font-weight="bold" text-anchor="middle" fill="#233C4E">velký žlábek <tspan font-weight="normal" fill="#5A5D51">(širší)</tspan></text>
+        <path d="M75 208 V216 H405 V208" fill="none" stroke="#B9791E" stroke-width="3"/>
+        <text x="240" y="244" font-size="20" font-weight="bold" text-anchor="middle" fill="#8F5D14">malý žlábek <tspan font-weight="normal" fill="#5A5D51">(užší)</tspan></text>
+        <text x="240" y="284" font-size="24" font-weight="bold" text-anchor="middle" fill="#1E2019">Pár G:C</text>
+        <line x1="500" y1="40" x2="500" y2="290" stroke="#D6D6C6" stroke-width="2"/>
+        <line x1="545" y1="72" x2="545" y2="198" stroke="#9A9C8E" stroke-width="6" stroke-linecap="round"/>
+        <line x1="955" y1="72" x2="955" y2="198" stroke="#9A9C8E" stroke-width="6" stroke-linecap="round"/>
+        <line x1="545" y1="135" x2="585" y2="135" stroke="#9A9C8E" stroke-width="3"/>
+        <line x1="915" y1="135" x2="955" y2="135" stroke="#9A9C8E" stroke-width="3"/>
+        <circle cx="545" cy="135" r="15" fill="#fff" stroke="#8A8C7E" stroke-width="3"/><text x="545" y="141" font-size="16" text-anchor="middle" fill="#5A5D51">S</text>
+        <circle cx="955" cy="135" r="15" fill="#fff" stroke="#8A8C7E" stroke-width="3"/><text x="955" y="141" font-size="16" text-anchor="middle" fill="#5A5D51">S</text>
+        <rect x="585" y="100" width="150" height="70" rx="10" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="2.5"/><text x="660.0" y="148" font-size="36" font-weight="bold" text-anchor="middle" fill="#5A5D51" opacity=".55">A</text>
+        <rect x="815" y="100" width="100" height="70" rx="10" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="2.5"/><text x="865.0" y="148" font-size="36" font-weight="bold" text-anchor="middle" fill="#5A5D51" opacity=".55">T</text>
+        <line x1="735" y1="124" x2="815" y2="124" stroke="#8A8C7E" stroke-width="3" stroke-dasharray="6 5"/>
+        <line x1="735" y1="146" x2="815" y2="146" stroke="#8A8C7E" stroke-width="3" stroke-dasharray="6 5"/>
+        <circle cx="615" cy="170" r="18" fill="#FBECE9" stroke="#C4695A" stroke-width="3"/><text x="615" y="176" font-size="16" font-weight="bold" text-anchor="middle" fill="#1E2019">N3</text>
+        <path d="M585 62 V54 H915 V62" fill="none" stroke="#5E8BAA" stroke-width="3"/>
+        <text x="750" y="38" font-size="20" font-weight="bold" text-anchor="middle" fill="#233C4E">velký žlábek <tspan font-weight="normal" fill="#5A5D51">(širší)</tspan></text>
+        <path d="M585 208 V216 H915 V208" fill="none" stroke="#B9791E" stroke-width="3"/>
+        <text x="750" y="244" font-size="20" font-weight="bold" text-anchor="middle" fill="#8F5D14">malý žlábek <tspan font-weight="normal" fill="#5A5D51">(užší)</tspan></text>
+        <text x="750" y="284" font-size="24" font-weight="bold" text-anchor="middle" fill="#1E2019">Pár A:T</text>
+      </svg>
+    </div>
+    <div class="legend"><span style="--c:#C4695A">N7 guaninu, N3 adeninu: labilní adukty</span><span style="--c:#D9AE62">N2 guaninu: objemné adukty</span><span style="--c:#5E8BAA">C8 guaninu: oxidace</span><span style="--c:#8A8C7E">O6 guaninu: viz rámeček</span></div>
+    <div class="grid-2 mt">
+      <div class="box blue"><div class="box-title">Proč právě tato místa</div><p>Elektrofil reaguje s atomy s volným elektronovým párem, které jsou prostorově přístupné. <strong>N7 guaninu</strong> je zpravidla nejčastěji alkylovaným místem. <strong>Objemné adukty</strong> (diolepoxid benzo[a]pyrenu) se tvoří hlavně na exocyklické aminoskupině <strong>N2 guaninu</strong> v malém žlábku.</p></div>
+      <div class="box amber"><div class="box-title">Četnost není totéž co význam</div><p>O6 guaninu se alkyluje méně často, ale mění párování: <strong>O6-alkylguanin se páruje s thyminem</strong> místo s cytosinem, takže po replikaci vzniká změna G:C → A:T. Opravuje ho enzym <strong>MGMT</strong>. N7-alkylguanin párování sám výrazně nemění; jeho význam spočívá v následcích (další slide).</p></div>
+    </div>
+    <div class="abbr"><span class="lbl">POJMY</span><b>žlábek</b> = prohlubeň mezi vlákny dvoušroubovice, přístupná molekulám z okolí · <b>S</b> = deoxyribóza s fosfátem (páteř) · <b>MGMT</b> = O6-methylguanin-DNA methyltransferáza · schéma je zjednodušené: znázorňuje jen orientaci hran bází vůči žlábkům, nikoli skutečnou geometrii</div>
+  </div>
+`);
+
+slide('ini-apurin','Iniciace: apurinní místo', `
+  <div class="slide-inner">
+    <p class="eyebrow">5 · Karcinogeneze · stadium 1 · hydrolyticky labilní adukty</p>
+    <h2 class="headline">Od N7-alkylguaninu k apurinnímu místu</h2>
+    <div class="diagram-box">
+      <svg viewBox="0 0 1000 320" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+        <text x="141" y="28" font-size="22" font-weight="bold" text-anchor="middle" fill="#9C3B2E">1 · Alkylace N7</text><text x="141" y="260" font-size="19" text-anchor="middle" fill="#1E2019"><tspan x="141" dy="0">Alkylační činidlo se naváže</tspan><tspan x="141" dy="23">na N7 guaninu; adukt nese</tspan><tspan x="141" dy="23">kladný náboj</tspan></text>
+        <line x1="15" y1="64" x2="267" y2="64" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <line x1="15" y1="218" x2="267" y2="218" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <rect x="28" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="50" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <circle cx="50" cy="64" r="6" fill="#8A8C7E"/><circle cx="50" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="28" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="50" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <line x1="44" y1="117" x2="44" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="56" y1="117" x2="56" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="88" y="64" width="44" height="50" rx="8" fill="#FBECE9" stroke="#C4695A" stroke-width="3"/><text x="110" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <circle cx="134" cy="76" r="15" fill="#C4695A" stroke="#fff" stroke-width="2"/><text x="134" y="81" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">R⁺</text>
+        <circle cx="110" cy="64" r="6" fill="#8A8C7E"/><circle cx="110" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="88" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="110" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <line x1="101" y1="117" x2="101" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="110" y1="117" x2="110" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="119" y1="117" x2="119" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="148" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="170" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <circle cx="170" cy="64" r="6" fill="#8A8C7E"/><circle cx="170" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="148" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="170" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <line x1="164" y1="117" x2="164" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="176" y1="117" x2="176" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="208" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="230" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <circle cx="230" cy="64" r="6" fill="#8A8C7E"/><circle cx="230" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="208" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="230" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <line x1="221" y1="117" x2="221" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="230" y1="117" x2="230" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="239" y1="117" x2="239" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="270" y1="140" x2="328" y2="140" stroke="#8A8C7E" stroke-width="4"/><path d="M324 128 L338 140 L324 152 Z" fill="#8A8C7E"/>
+        <text x="481" y="28" font-size="22" font-weight="bold" text-anchor="middle" fill="#8F5D14">2 · Labilní vazba</text><text x="481" y="260" font-size="19" text-anchor="middle" fill="#1E2019"><tspan x="481" dy="0">Kladný náboj oslabuje vazbu</tspan><tspan x="481" dy="23">báze k deoxyribóze</tspan><tspan x="481" dy="23">(N-glykosidovou)</tspan></text>
+        <line x1="355" y1="64" x2="607" y2="64" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <line x1="355" y1="218" x2="607" y2="218" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <rect x="368" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="390" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <circle cx="390" cy="64" r="6" fill="#8A8C7E"/><circle cx="390" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="368" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="390" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <line x1="384" y1="117" x2="384" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="396" y1="117" x2="396" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="428" y="80" width="44" height="50" rx="8" fill="#FBECE9" stroke="#C4695A" stroke-width="3" stroke-dasharray="7 5"/><text x="450" y="113" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <line x1="450" y1="64" x2="450" y2="80" stroke="#9C3B2E" stroke-width="3" stroke-dasharray="3 3"/><text x="472" y="78" font-size="20" font-weight="bold" fill="#9C3B2E">✕</text>
+        <circle cx="450" cy="64" r="6" fill="#8A8C7E"/><circle cx="450" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="428" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="450" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <line x1="441" y1="133" x2="441" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="450" y1="133" x2="450" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="459" y1="133" x2="459" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="488" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="510" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <circle cx="510" cy="64" r="6" fill="#8A8C7E"/><circle cx="510" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="488" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="510" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <line x1="504" y1="117" x2="504" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="516" y1="117" x2="516" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="548" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="570" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <circle cx="570" cy="64" r="6" fill="#8A8C7E"/><circle cx="570" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="548" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="570" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <line x1="561" y1="117" x2="561" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="570" y1="117" x2="570" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="579" y1="117" x2="579" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="610" y1="140" x2="668" y2="140" stroke="#8A8C7E" stroke-width="4"/><path d="M664 128 L678 140 L664 152 Z" fill="#8A8C7E"/><text x="644.0" y="122" font-size="19" text-anchor="middle" fill="#5A5D51">+ H₂O</text>
+        <text x="821" y="28" font-size="22" font-weight="bold" text-anchor="middle" fill="#233C4E">3 · Apurinní místo</text><text x="821" y="260" font-size="19" text-anchor="middle" fill="#1E2019"><tspan x="821" dy="0">Báze se uvolní; v řetězci</tspan><tspan x="821" dy="23">zůstává páteř, ale chybí</tspan><tspan x="821" dy="23">báze (AP místo)</tspan></text>
+        <line x1="695" y1="64" x2="947" y2="64" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <line x1="695" y1="218" x2="947" y2="218" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <rect x="708" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="730" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <circle cx="730" cy="64" r="6" fill="#8A8C7E"/><circle cx="730" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="708" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="730" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <line x1="724" y1="117" x2="724" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="736" y1="117" x2="736" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="768" y="64" width="44" height="50" rx="8" fill="none" stroke="#9C3B2E" stroke-width="3" stroke-dasharray="7 5"/><text x="790" y="97" font-size="20" font-weight="bold" text-anchor="middle" fill="#9C3B2E">AP</text>
+        <circle cx="790" cy="64" r="6" fill="#8A8C7E"/><circle cx="790" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="768" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="790" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <rect x="828" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="850" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <circle cx="850" cy="64" r="6" fill="#8A8C7E"/><circle cx="850" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="828" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="850" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <line x1="844" y1="117" x2="844" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="856" y1="117" x2="856" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="888" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="910" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <circle cx="910" cy="64" r="6" fill="#8A8C7E"/><circle cx="910" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="888" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="910" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <line x1="901" y1="117" x2="901" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="910" y1="117" x2="910" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="919" y1="117" x2="919" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+      </svg>
+    </div>
+    <div class="grid-2 mt">
+      <div class="box green"><div class="box-title">Oprava před replikací</div><p>Apurinní místo rozpozná <strong>bázová excizní reparace (BER)</strong>: AP endonukleáza řetězec přeruší, poškozené místo se odstraní a správný nukleotid se doplní podle protilehlého vlákna.</p></div>
+      <div class="box red"><div class="box-title">Replikace přes neopravené místo</div><p>Místo neobsahuje informaci o tom, kterou bázi zařadit. Často se zařadí <strong>adenin</strong> (tzv. A-pravidlo), takže po další replikaci vzniká z páru G:C pár T:A (transverze G → T). Nejde o jediný možný výsledek: replikace se může zastavit.</p></div>
+    </div>
+    <div class="abbr"><span class="lbl">POJMY</span><b>AP místo</b> = apurinní místo, úsek DNA bez purinové báze · <b>N-glykosidová vazba</b> = vazba mezi bází a deoxyribózou · <b>transverze</b> = záměna purinu za pyrimidin nebo naopak · <b>R⁺</b> = alkylová skupina z elektrofilního činidla · apurinní místa vznikají i bez karcinogenu spontánní hydrolýzou, činidla proces urychlují</div>
+  </div>
+`);
+
+slide('ini-objemne','Iniciace: objemné adukty', `
+  <div class="slide-inner">
+    <p class="eyebrow">5 · Karcinogeneze · stadium 1 · chemicky stálé adukty</p>
+    <h2 class="headline">Objemný adukt: oprava, nebo replikace přes léze</h2>
+    <div class="diagram-box">
+      <svg viewBox="0 0 1000 340" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+        <text x="141" y="28" font-size="22" font-weight="bold" text-anchor="middle" fill="#8F5D14">1 · Objemný adukt</text><text x="141" y="262" font-size="19" text-anchor="middle" fill="#1E2019"><tspan x="141" dy="0">Diolepoxid benzo[a]pyrenu</tspan><tspan x="141" dy="23">na N2 guaninu: stálý adukt,</tspan><tspan x="141" dy="23">lokálně deformuje šroubovici</tspan></text>
+        <path d="M15 64 H68 Q110 36 152 64 H267" fill="none" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <line x1="15" y1="218" x2="267" y2="218" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <rect x="28" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="50" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <rect x="28" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="50" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <circle cx="50" cy="64" r="6" fill="#8A8C7E"/><circle cx="50" cy="218" r="6" fill="#8A8C7E"/>
+        <line x1="44" y1="117" x2="44" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="56" y1="117" x2="56" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="88" y="64" width="44" height="50" rx="8" fill="#FDF3E1" stroke="#D9AE62" stroke-width="3"/><text x="110" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <rect x="88" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="110" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <circle cx="110" cy="64" r="6" fill="#8A8C7E"/><circle cx="110" cy="218" r="6" fill="#8A8C7E"/>
+        <polygon points="117.3,138.5 106.0,145.0 94.7,138.5 94.7,125.5 106.0,119.0 117.3,125.5" fill="#FDF3E1" stroke="#B9791E" stroke-width="2.5"/><polygon points="138.3,150.5 127.0,157.0 115.7,150.5 115.7,137.5 127.0,131.0 138.3,137.5" fill="#FDF3E1" stroke="#B9791E" stroke-width="2.5"/>
+        <line x1="101" y1="117" x2="101" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="110" y1="117" x2="110" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="119" y1="117" x2="119" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="148" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="170" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <rect x="148" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="170" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <circle cx="170" cy="64" r="6" fill="#8A8C7E"/><circle cx="170" cy="218" r="6" fill="#8A8C7E"/>
+        <line x1="164" y1="117" x2="164" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="176" y1="117" x2="176" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="208" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="230" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <rect x="208" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="230" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <circle cx="230" cy="64" r="6" fill="#8A8C7E"/><circle cx="230" cy="218" r="6" fill="#8A8C7E"/>
+        <line x1="221" y1="117" x2="221" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="230" y1="117" x2="230" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="239" y1="117" x2="239" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <path d="M274 141 C305 141 305 76 332 76" fill="none" stroke="#8A8C7E" stroke-width="4"/><path d="M322 67 L336 76 L322 85 Z" fill="#8A8C7E"/>
+        <path d="M274 141 C305 141 305 232 332 232" fill="none" stroke="#8A8C7E" stroke-width="4"/><path d="M322 223 L336 232 L322 241 Z" fill="#8A8C7E"/>
+        <rect x="340" y="14" width="300" height="128" rx="14" fill="#EAF4EC" stroke="#86AE8D" stroke-width="2.5"/><text x="490.0" y="46" font-size="22" font-weight="bold" text-anchor="middle" fill="#2A3F2D">Oprava: NER</text><text x="490.0" y="74" font-size="19" text-anchor="middle" fill="#1E2019">Vyříznutí krátkého úseku</text><text x="490.0" y="97" font-size="19" text-anchor="middle" fill="#1E2019">s lézí a dosyntetizování</text><text x="490.0" y="120" font-size="19" text-anchor="middle" fill="#1E2019">podle druhého vlákna</text>
+        <rect x="340" y="172" width="300" height="128" rx="14" fill="#FBECE9" stroke="#D9897B" stroke-width="2.5"/><text x="490.0" y="204" font-size="22" font-weight="bold" text-anchor="middle" fill="#9C3B2E">Neopraveno: replikace</text><text x="490.0" y="232" font-size="19" text-anchor="middle" fill="#1E2019">Polymeráza narazí na adukt;</text><text x="490.0" y="255" font-size="19" text-anchor="middle" fill="#1E2019">může jej přejít translezní</text><text x="490.0" y="278" font-size="19" text-anchor="middle" fill="#1E2019">syntézou (bypass)</text>
+        <line x1="640" y1="236" x2="672" y2="236" stroke="#8A8C7E" stroke-width="4"/>
+        <line x1="672" y1="170" x2="672" y2="302" stroke="#8A8C7E" stroke-width="4"/>
+        <line x1="672" y1="170" x2="700" y2="170" stroke="#8A8C7E" stroke-width="4"/><path d="M690 161 L704 170 L690 179 Z" fill="#8A8C7E"/>
+        <line x1="672" y1="236" x2="700" y2="236" stroke="#8A8C7E" stroke-width="4"/><path d="M690 227 L704 236 L690 245 Z" fill="#8A8C7E"/>
+        <line x1="672" y1="302" x2="700" y2="302" stroke="#8A8C7E" stroke-width="4"/><path d="M690 293 L704 302 L690 311 Z" fill="#8A8C7E"/>
+        <rect x="708" y="144" width="285" height="52" rx="12" fill="#EAF4EC" stroke="#86AE8D" stroke-width="2.5"/>
+        <text x="850" y="168" font-size="19" font-weight="bold" text-anchor="middle" fill="#2A3F2D">bezchybný bypass</text><text x="850" y="188" font-size="17" text-anchor="middle" fill="#1E2019">bez mutace</text>
+        <rect x="708" y="206" width="285" height="60" rx="12" fill="#FBECE9" stroke="#D9897B" stroke-width="2.5"/>
+        <text x="850" y="232" font-size="19" font-weight="bold" text-anchor="middle" fill="#9C3B2E">chybný bypass: mutace</text><text x="850" y="255" font-size="17" text-anchor="middle" fill="#1E2019">u tohoto aduktu převážně G → T</text>
+        <rect x="708" y="276" width="285" height="52" rx="12" fill="#F0F1EA" stroke="#9A9C8E" stroke-width="2.5"/>
+        <text x="850" y="308" font-size="19" font-weight="bold" text-anchor="middle" fill="#5A5D51">zastavení: smrt buňky</text>
+      </svg>
+    </div>
+    <div class="grid-2 mt">
+      <div class="box blue"><div class="box-title">Stálý adukt</div><p>Na rozdíl od N7-alkylguaninu se objemný adukt z řetězce <strong>spontánně neodštěpuje</strong>. Zůstává v DNA, dokud ho buňka neodstraní, a deformuje šroubovici. Takové poškození rozpoznává <strong>nukleotidová excizní reparace (NER)</strong>.</p></div>
+      <div class="box amber"><div class="box-title">Kde vzniká mutace</div><p>Mutace vzniká zejména tehdy, když se adukt <strong>nestihne opravit před replikací</strong> a polymeráza jej přejde s chybou. Oprava sama mutaci nevytváří. Zda buňka přežije, záleží na typu aduktu, polymerázách i opravných systémech.</p></div>
+    </div>
+    <div class="abbr"><span class="lbl">POJMY</span><b>NER</b> = nukleotidová excizní reparace, odstraňuje objemné léze · <b>translezní syntéza</b> = syntéza DNA přes poškozené místo specializovanými polymerázami · <b>bypass</b> = přejití léze při replikaci · <b>diolepoxid</b> = aktivní metabolit benzo[a]pyrenu (vzniká metabolickou aktivací, viz PAU dále)</div>
+  </div>
+`);
+
+slide('ini-krizove','Iniciace: křížové vazby', `
+  <div class="slide-inner">
+    <p class="eyebrow">5 · Karcinogeneze · stadium 1 · bifunkční alkylační činidla</p>
+    <h2 class="headline">Křížové vazby: můstek mezi dvěma místy DNA</h2>
+    <div class="diagram-box">
+      <svg viewBox="0 0 1000 330" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+        <text x="166" y="28" font-size="22" font-weight="bold" text-anchor="middle" fill="#2F6B45">Mezivláknová vazba</text><text x="166" y="262" font-size="19" text-anchor="middle" fill="#1E2019"><tspan x="166" dy="0">Propojuje dvě protilehlá vlákna:</tspan><tspan x="166" dy="23">vlákna nelze oddělit, blokuje</tspan><tspan x="166" dy="23">replikaci i transkripci</tspan></text>
+        <line x1="25" y1="64" x2="307" y2="64" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <line x1="25" y1="218" x2="307" y2="218" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <rect x="38" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="60" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <rect x="38" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="60" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <circle cx="60" cy="64" r="6" fill="#8A8C7E"/><circle cx="60" cy="218" r="6" fill="#8A8C7E"/>
+        <line x1="54" y1="117" x2="54" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="66" y1="117" x2="66" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="108" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="130" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <rect x="108" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="130" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <circle cx="130" cy="64" r="6" fill="#8A8C7E"/><circle cx="130" cy="218" r="6" fill="#8A8C7E"/>
+        <line x1="121" y1="117" x2="121" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="130" y1="117" x2="130" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="139" y1="117" x2="139" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="178" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="200" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <rect x="178" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="200" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <circle cx="200" cy="64" r="6" fill="#8A8C7E"/><circle cx="200" cy="218" r="6" fill="#8A8C7E"/>
+        <line x1="191" y1="117" x2="191" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="200" y1="117" x2="200" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="209" y1="117" x2="209" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="248" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="270" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <rect x="248" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="270" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <circle cx="270" cy="64" r="6" fill="#8A8C7E"/><circle cx="270" cy="218" r="6" fill="#8A8C7E"/>
+        <line x1="264" y1="117" x2="264" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="276" y1="117" x2="276" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <path d="M130 114 L200 168" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><path d="M130 114 L200 168" fill="none" stroke="#2F6B45" stroke-width="6" stroke-linejoin="round"/>
+        <rect x="131.0" y="127" width="68" height="28" rx="14" fill="#2F6B45"/><text x="165.0" y="147" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">yperit</text>
+        <line x1="500" y1="40" x2="500" y2="320" stroke="#D6D6C6" stroke-width="2"/>
+        <text x="666" y="28" font-size="22" font-weight="bold" text-anchor="middle" fill="#2F6B45">Vnitrovláknová vazba</text><text x="666" y="262" font-size="19" text-anchor="middle" fill="#1E2019"><tspan x="666" dy="0">Propojuje dvě báze téhož vlákna:</tspan><tspan x="666" dy="23">blokuje postup polymerázy,</tspan><tspan x="666" dy="23">vlákna se oddělit mohou</tspan></text>
+        <line x1="525" y1="64" x2="807" y2="64" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <line x1="525" y1="218" x2="807" y2="218" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <rect x="538" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="560" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <rect x="538" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="560" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <circle cx="560" cy="64" r="6" fill="#8A8C7E"/><circle cx="560" cy="218" r="6" fill="#8A8C7E"/>
+        <line x1="554" y1="117" x2="554" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="566" y1="117" x2="566" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="608" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="630" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <rect x="608" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="630" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <circle cx="630" cy="64" r="6" fill="#8A8C7E"/><circle cx="630" cy="218" r="6" fill="#8A8C7E"/>
+        <line x1="621" y1="117" x2="621" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="630" y1="117" x2="630" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="639" y1="117" x2="639" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="678" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="700" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <rect x="678" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="700" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <circle cx="700" cy="64" r="6" fill="#8A8C7E"/><circle cx="700" cy="218" r="6" fill="#8A8C7E"/>
+        <line x1="691" y1="117" x2="691" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="700" y1="117" x2="700" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="709" y1="117" x2="709" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <rect x="748" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="770" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <rect x="748" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="770" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <circle cx="770" cy="64" r="6" fill="#8A8C7E"/><circle cx="770" cy="218" r="6" fill="#8A8C7E"/>
+        <line x1="764" y1="117" x2="764" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="776" y1="117" x2="776" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <path d="M630 114 V136 H700 V114" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/><path d="M630 114 V136 H700 V114" fill="none" stroke="#2F6B45" stroke-width="6" stroke-linejoin="round"/>
+        <rect x="631.0" y="122" width="68" height="28" rx="14" fill="#2F6B45"/><text x="665.0" y="142" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">yperit</text>
+      </svg>
+    </div>
+    <div class="grid-2 mt">
+      <div class="box green"><div class="box-title">Bifunkční činidlo</div><p>Yperit má <strong>dvě reaktivní skupiny</strong>. Jedna se naváže na N7 guaninu, druhá může reagovat s další bází. Vzniká můstek, který leží <strong>uvnitř jednoho vlákna, nebo mezi dvěma vlákny</strong>. Monofunkční činidlo takový můstek vytvořit nemůže.</p></div>
+      <div class="box amber"><div class="box-title">Menšina aduktů, velký význam</div><p>Většinu aduktů yperitu tvoří monoadukty; křížové vazby jsou méně časté, ale zpravidla se považují za <strong>cytotoxicky nejzávažnější</strong>. Jejich oprava je náročná a zapojuje více opravných drah.</p></div>
+    </div>
+    <div class="abbr"><span class="lbl">POJMY</span><b>monoadukt</b> = adukt vázaný jen jednou vazbou · <b>bifunkční</b> = se dvěma reaktivními skupinami · <b>transkripce</b> = přepis DNA do RNA · schéma je zjednodušené: můstek je znázorněn jako přímé spojení bází, nikoli skutečná geometrie</div>
+  </div>
+`);
+
+slide('ini-oxid-zareni','Iniciace: oxidace, UV a záření', `
+  <div class="slide-inner">
+    <p class="eyebrow">5 · Karcinogeneze · stadium 1 · oxidační poškození a nechemické iniciátory</p>
+    <h2 class="headline">Tři jiné léze: oxidace, UV záření, ionizující záření</h2>
+    <div class="diagram-box">
+      <svg viewBox="0 0 1000 320" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+        <text x="151" y="28" font-size="22" font-weight="bold" text-anchor="middle" fill="#233C4E">Oxidace: 8-oxoguanin</text><text x="151" y="262" font-size="19" text-anchor="middle" fill="#1E2019"><tspan x="151" dy="0">oG se může párovat s adeninem</tspan><tspan x="151" dy="23">místo s cytosinem: transverze</tspan><tspan x="151" dy="23">G:C → T:A</tspan></text>
+        <line x1="15" y1="64" x2="297" y2="64" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <line x1="15" y1="218" x2="297" y2="218" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <rect x="28.0" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="50" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <rect x="28.0" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="50" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <line x1="44" y1="117" x2="44" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="56" y1="117" x2="56" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="50" cy="64" r="6" fill="#8A8C7E"/><circle cx="50" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="98.0" y="64" width="44" height="50" rx="8" fill="#EAF2F8" stroke="#5E8BAA" stroke-width="3"/><text x="120" y="97" font-size="22" font-weight="bold" text-anchor="middle" fill="#1E2019">oG</text>
+        <rect x="98.0" y="168" width="44" height="50" rx="8" fill="#FBECE9" stroke="#D9897B" stroke-width="3"/><text x="120" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <line x1="114" y1="117" x2="114" y2="165" stroke="#9C3B2E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="126" y1="117" x2="126" y2="165" stroke="#9C3B2E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="120" cy="64" r="6" fill="#8A8C7E"/><circle cx="120" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="168.0" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="190" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <rect x="168.0" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="190" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <line x1="181" y1="117" x2="181" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="190" y1="117" x2="190" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="199" y1="117" x2="199" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="190" cy="64" r="6" fill="#8A8C7E"/><circle cx="190" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="238.0" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="260" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <rect x="238.0" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="260" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <line x1="251" y1="117" x2="251" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="260" y1="117" x2="260" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="269" y1="117" x2="269" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="260" cy="64" r="6" fill="#8A8C7E"/><circle cx="260" cy="218" r="6" fill="#8A8C7E"/>
+        <text x="481" y="28" font-size="22" font-weight="bold" text-anchor="middle" fill="#6A55A8">UV: pyrimidinový dimer</text><text x="481" y="262" font-size="19" text-anchor="middle" fill="#1E2019"><tspan x="481" dy="0">Sousední pyrimidiny téhož vlákna</tspan><tspan x="481" dy="23">se spojí cyklobutanovým kruhem</tspan><tspan x="481" dy="23">(TT, TC, CT, CC)</tspan></text>
+        <line x1="345" y1="64" x2="627" y2="64" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <line x1="345" y1="218" x2="627" y2="218" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <rect x="358.0" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="380" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <rect x="358.0" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="380" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <line x1="374" y1="117" x2="374" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="386" y1="117" x2="386" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="380" cy="64" r="6" fill="#8A8C7E"/><circle cx="380" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="428.0" y="64" width="44" height="50" rx="8" fill="#F1EDF9" stroke="#6A55A8" stroke-width="3"/><text x="450" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <rect x="428.0" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="450" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <line x1="444" y1="117" x2="444" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="456" y1="117" x2="456" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="450" cy="64" r="6" fill="#8A8C7E"/><circle cx="450" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="498.0" y="64" width="44" height="50" rx="8" fill="#F1EDF9" stroke="#6A55A8" stroke-width="3"/><text x="520" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <rect x="498.0" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="520" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <line x1="514" y1="117" x2="514" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="526" y1="117" x2="526" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="520" cy="64" r="6" fill="#8A8C7E"/><circle cx="520" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="568.0" y="64" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="590" y="97" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <rect x="568.0" y="168" width="44" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="590" y="201" font-size="26" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <line x1="581" y1="117" x2="581" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="590" y1="117" x2="590" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="599" y1="117" x2="599" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="590" cy="64" r="6" fill="#8A8C7E"/><circle cx="590" cy="218" r="6" fill="#8A8C7E"/>
+        <line x1="472" y1="82" x2="498" y2="82" stroke="#6A55A8" stroke-width="5"/><line x1="472" y1="98" x2="498" y2="98" stroke="#6A55A8" stroke-width="5"/>
+        <rect x="476.0" y="80" width="18" height="20" fill="#fff" stroke="#6A55A8" stroke-width="4"/>
+        <text x="798" y="28" font-size="22" font-weight="bold" text-anchor="middle" fill="#9C3B2E">Ionizující záření: zlomy</text><text x="798" y="262" font-size="19" text-anchor="middle" fill="#1E2019"><tspan x="798" dy="0">Jednovláknový (SSB) a</tspan><tspan x="798" dy="23">dvouvláknový (DSB) zlom;</tspan><tspan x="798" dy="23">DSB je závažnější</tspan></text>
+        <line x1="673" y1="64" x2="749.0" y2="64" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/><line x1="773.0" y1="64" x2="837.0" y2="64" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/><line x1="861.0" y1="64" x2="943" y2="64" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <line x1="673" y1="218" x2="837.0" y2="218" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/><line x1="861.0" y1="218" x2="943" y2="218" stroke="#9A9C8E" stroke-width="5" stroke-linecap="round"/>
+        <rect x="677.0" y="64" width="36" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="695" y="97" font-size="22" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <rect x="677.0" y="168" width="36" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="695" y="201" font-size="22" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <line x1="689" y1="117" x2="689" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="701" y1="117" x2="701" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="695" cy="64" r="6" fill="#8A8C7E"/><circle cx="695" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="721.0" y="64" width="36" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="739" y="97" font-size="22" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <rect x="721.0" y="168" width="36" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="739" y="201" font-size="22" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <line x1="733" y1="117" x2="733" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="745" y1="117" x2="745" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="739" cy="64" r="6" fill="#8A8C7E"/><circle cx="739" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="765.0" y="64" width="36" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="783" y="97" font-size="22" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <rect x="765.0" y="168" width="36" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="783" y="201" font-size="22" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <line x1="774" y1="117" x2="774" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="783" y1="117" x2="783" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="792" y1="117" x2="792" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="783" cy="64" r="6" fill="#8A8C7E"/><circle cx="783" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="809.0" y="64" width="36" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="827" y="97" font-size="22" font-weight="bold" text-anchor="middle" fill="#1E2019">G</text>
+        <rect x="809.0" y="168" width="36" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="827" y="201" font-size="22" font-weight="bold" text-anchor="middle" fill="#1E2019">C</text>
+        <line x1="818" y1="117" x2="818" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="827" y1="117" x2="827" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="836" y1="117" x2="836" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="827" cy="64" r="6" fill="#8A8C7E"/><circle cx="827" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="853.0" y="64" width="36" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="871" y="97" font-size="22" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <rect x="853.0" y="168" width="36" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="871" y="201" font-size="22" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <line x1="865" y1="117" x2="865" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="877" y1="117" x2="877" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="871" cy="64" r="6" fill="#8A8C7E"/><circle cx="871" cy="218" r="6" fill="#8A8C7E"/>
+        <rect x="897.0" y="64" width="36" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="915" y="97" font-size="22" font-weight="bold" text-anchor="middle" fill="#1E2019">A</text>
+        <rect x="897.0" y="168" width="36" height="50" rx="8" fill="#FFFFFE" stroke="#9A9C8E" stroke-width="3"/><text x="915" y="201" font-size="22" font-weight="bold" text-anchor="middle" fill="#1E2019">T</text>
+        <line x1="909" y1="117" x2="909" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/><line x1="921" y1="117" x2="921" y2="165" stroke="#8A8C7E" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <circle cx="915" cy="64" r="6" fill="#8A8C7E"/><circle cx="915" cy="218" r="6" fill="#8A8C7E"/>
+        <polyline points="757.0,56 762.0,67 760.0,71 765.0,74" fill="none" stroke="#9C3B2E" stroke-width="4" stroke-linejoin="round"/>
+        <polyline points="845.0,56 850.0,67 848.0,71 853.0,74" fill="none" stroke="#9C3B2E" stroke-width="4" stroke-linejoin="round"/>
+        <polyline points="845.0,210 850.0,221 848.0,225 853.0,228" fill="none" stroke="#9C3B2E" stroke-width="4" stroke-linejoin="round"/>
+        <text x="761.0" y="52" font-size="19" font-weight="bold" text-anchor="middle" fill="#9C3B2E">SSB</text><text x="849.0" y="52" font-size="19" font-weight="bold" text-anchor="middle" fill="#9C3B2E">DSB</text>
+        <line x1="330" y1="40" x2="330" y2="300" stroke="#D6D6C6" stroke-width="2"/><line x1="660" y1="40" x2="660" y2="300" stroke="#D6D6C6" stroke-width="2"/>
+      </svg>
+    </div>
+    <div class="grid-3 mt">
+      <div class="box blue"><div class="box-title">Oxidace</div><p>Hydroxylový radikál vzniká i při normálním metabolismu. <strong>8-oxoguanin (oG)</strong> je biomarker oxidačního stresu; v moči se však měří spíše produkty opravy než samo poškození. <strong>Ethenoadukty</strong> jsou jiný typ: vznikají z aldehydů peroxidace lipidů a také z metabolitů vinylchloridu.</p></div>
+      <div class="box violet"><div class="box-title">UV záření</div><p>UVB přímo vyvolává <strong>cyklobutanové pyrimidinové dimery</strong> a 6-4 fotoprodukty. Typická je změna <strong>C → T</strong> v místech sousedních pyrimidinů (T, C); schémata jsou zjednodušená. Dimery odstraňuje NER; její porucha vede k <em>xeroderma pigmentosum</em>.</p></div>
+      <div class="box red"><div class="box-title">Ionizující záření</div><p>Působí přímo i nepřímo, přes radikály vzniklé z vody. Vznikají <strong>zlomy</strong> a poškození bází. Dvouvláknové zlomy opravují jiné dráhy než NER (nukleotidová excizní reparace) či BER (bázová excizní reparace) a jejich chybná oprava vede často k přestavbám chromozomů.</p></div>
+    </div>
+    <div class="box amber mt"><p>Všechna tři poškození jsou DNA léze, ale <strong>liší se typem léze i mutačním spektrem</strong>: oxidace vede převážně ke G → T, UV ke C → T, záření ke zlomům. Proto nelze říci, že výsledek je týž.</p></div>
+      </div>
+`);
+
+slide('ini-mutace','Iniciace: od léze k mutaci', `
+  <div class="slide-inner">
+    <p class="eyebrow">5 · Karcinogeneze · stadium 1 · shrnutí</p>
+    <h2 class="headline">Od léze k mutaci: výsledek není předem daný</h2>
+    <div class="diagram-box">
+      <svg viewBox="0 0 1000 290" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+        <rect x="10" y="96" width="170" height="84" rx="14" fill="#FBECE9" stroke="#D9897B" stroke-width="2.5"/>
+        <text x="95" y="130" font-size="22" font-weight="bold" text-anchor="middle" fill="#9C3B2E">Léze v DNA</text><text x="95" y="156" font-size="16" text-anchor="middle" fill="#1E2019">adukt, oxidace, dimer</text>
+        <line x1="182" y1="138" x2="238" y2="138" stroke="#8A8C7E" stroke-width="4"/><path d="M242 129 L256 138 L242 147 Z" fill="#8A8C7E"/>
+        <rect x="258" y="86" width="200" height="104" rx="14" fill="#FDF3E1" stroke="#D9AE62" stroke-width="2.5"/>
+        <text x="358" y="125" font-size="22" font-weight="bold" text-anchor="middle" fill="#8F5D14">Opravena před</text><text x="358" y="152" font-size="22" font-weight="bold" text-anchor="middle" fill="#8F5D14">replikací?</text>
+        <path d="M458 118 C485 118 485 52 510 52" fill="none" stroke="#8A8C7E" stroke-width="4"/><path d="M508 43 L522 52 L508 61 Z" fill="#8A8C7E"/>
+        <path d="M458 158 C485 158 485 218 510 218" fill="none" stroke="#8A8C7E" stroke-width="4"/><path d="M508 209 L522 218 L508 227 Z" fill="#8A8C7E"/>
+        <text x="476" y="38" font-size="20" font-weight="bold" fill="#2A3F2D">ano</text><text x="478" y="246" font-size="20" font-weight="bold" fill="#9C3B2E">ne</text>
+        <rect x="526" y="14" width="250" height="76" rx="14" fill="#EAF4EC" stroke="#86AE8D" stroke-width="2.5"/>
+        <text x="651" y="46" font-size="21" font-weight="bold" text-anchor="middle" fill="#2A3F2D">DNA obnovena</text><text x="651" y="72" font-size="18" text-anchor="middle" fill="#1E2019">buňka pokračuje beze změny</text>
+        <rect x="526" y="176" width="232" height="84" rx="14" fill="#FBECE9" stroke="#D9897B" stroke-width="2.5"/>
+        <text x="642" y="209" font-size="21" font-weight="bold" text-anchor="middle" fill="#9C3B2E">Replikace přes lézi</text><text x="642" y="236" font-size="18" text-anchor="middle" fill="#1E2019">tři možné výsledky</text>
+        <line x1="760" y1="218" x2="780" y2="218" stroke="#8A8C7E" stroke-width="4"/><line x1="780" y1="140" x2="780" y2="258" stroke="#8A8C7E" stroke-width="4"/>
+        <line x1="780" y1="140" x2="796" y2="140" stroke="#8A8C7E" stroke-width="4"/><path d="M794 131 L808 140 L794 149 Z" fill="#8A8C7E"/>
+        <line x1="780" y1="198" x2="796" y2="198" stroke="#8A8C7E" stroke-width="4"/><path d="M794 189 L808 198 L794 207 Z" fill="#8A8C7E"/>
+        <line x1="780" y1="258" x2="796" y2="258" stroke="#8A8C7E" stroke-width="4"/><path d="M794 249 L808 258 L794 267 Z" fill="#8A8C7E"/>
+        <rect x="812" y="116" width="184" height="48" rx="12" fill="#EAF4EC" stroke="#86AE8D" stroke-width="2.5"/>
+        <text x="904" y="137" font-size="18" font-weight="bold" text-anchor="middle" fill="#2A3F2D">bezchybný průchod</text><text x="904" y="156" font-size="16" text-anchor="middle" fill="#1E2019">bez mutace</text>
+        <rect x="812" y="172" width="184" height="52" rx="12" fill="#FBECE9" stroke="#D9897B" stroke-width="2.5"/>
+        <text x="904" y="193" font-size="18" font-weight="bold" text-anchor="middle" fill="#9C3B2E">chybný průchod</text><text x="904" y="213" font-size="16" text-anchor="middle" fill="#1E2019">mutace</text>
+        <rect x="812" y="234" width="184" height="48" rx="12" fill="#F0F1EA" stroke="#9A9C8E" stroke-width="2.5"/>
+        <text x="904" y="255" font-size="18" font-weight="bold" text-anchor="middle" fill="#5A5D51">zastavení</text><text x="904" y="274" font-size="16" text-anchor="middle" fill="#1E2019">smrt buňky</text>
+      </svg>
+    </div>
+    <div class="flow">
+      <div class="step s-red"><b>Léze na vlákně</b>např. apurinní místo v páru G:C</div>
+      <div class="arr">→</div>
+      <div class="step s-amber"><b>1. replikace</b>naproti léze se zařadí nesprávná báze, např. adenin</div>
+      <div class="arr">→</div>
+      <div class="step s-violet"><b>2. replikace</b>adenin se páruje s thyminem; pár G:C je nahrazen párem T:A</div>
+    </div>
+    <div class="grid-2 mt">
+      <div class="box amber"><div class="box-title">Kdy je mutace zafixována</div><p>Po první replikaci je v jedné dceřiné molekule chybný pár. Teprve po <strong>další replikaci</strong> se z něj stane trvalá změna sekvence, pokud ji dříve nerozpozná oprava chybného párování.</p></div>
+      <div class="box blue"><div class="box-title">Iniciovaná buňka</div><p>Mutace v kritickém genu činí buňku <strong>iniciovanou</strong>. K nádoru však nevede sama: potřebuje promoci a progresi. Čas na opravu poskytuje zastavení buněčného cyklu (<strong>p53</strong>, další slide).</p></div>
+    </div>
   </div>
 `);
 
@@ -1621,7 +2221,7 @@ slide('oprava','Opravné mechanismy', `
       <div class="box blue"><div class="box-title">Tři úrovně obrany</div><p><strong>1 · Oprava DNA</strong> – excizní reparace báze nebo nukleotidu, oprava chybného párování, oprava dvouvláknových zlomů.</p><p><strong>2 · Kontrolní body a apoptóza</strong> – bílkovina <strong>p53</strong>, kódovaná tumor supresorovým genem <em>TP53</em>, zastaví buněčný cyklus do doby opravy a při rozsáhlém poškození spustí řízenou buněčnou smrt.</p><p><strong>3 · Imunitní dohled</strong> – iniciovaná buňka může být rozpoznána a eliminována imunitním systémem.</p></div>
     </div>
     <div class="box red mt"><div class="box-title">Kde se obrana láme</div><p>Nejnebezpečnější jsou mutace v genech, které <strong>řídí samotnou obranu</strong>. Mutace <em>TP53</em> je přítomna ve více než polovině lidských nádorů; buňka tím ztrácí schopnost zastavit cyklus i spustit apoptózu, a hromadění dalších mutací se zrychluje. Připomeňme konkrétní příklad z přednášky 7: aflatoxin B1 vyvolává charakteristickou mutaci v <strong>kodonu 249</strong> genu <em>TP53</em>.</p></div>
-    <div class="abbr"><span class="lbl">POJMY</span><b>apoptóza</b> = programovaná buněčná smrt · <b>tumor supresorový gen</b> = gen, jehož produkt brzdí dělení buňky; jeho ztráta funkce dělení uvolňuje · <b>excizní reparace</b> = vyříznutí poškozeného úseku a jeho dosyntetizování podle druhého vlákna</div>
+    <div class="abbr"><span class="lbl">POJMY</span><b>apoptóza</b> = programovaná buněčná smrt · <b>tumor supresorový gen</b> = gen, jehož produkt brání nekontrolovanému množení buňky (zastavuje buněčný cyklus, umožňuje opravu DNA nebo spouští apoptózu); ztráta nebo inaktivace takového genu umožňuje nekontrolované dělení · <b>excizní reparace</b> = vyříznutí poškozeného úseku a jeho dosyntetizování podle druhého vlákna</div>
   </div>
 `);
 
@@ -1918,21 +2518,35 @@ slide('shrnuti','Shrnutí', `
       <div class="box amber"><div class="box-title">Karcinogeneze</div><p>Vícestupňový proces: iniciace, promoce a progrese; metastazování je projev pokročilého nádoru. Mnohé chemické karcinogeny vyžadují metabolickou aktivaci.</p></div>
       <div class="box green"><div class="box-title">Regulace</div><p>Genotoxické karcinogeny se často hodnotí pomocí pravděpodobnostních modelů. Referenční hodnotu pro negenotoxický účinek lze odvodit, pokud data podporují práh. IARC hodnotí sílu důkazu, CLP stanovuje právní klasifikaci.</p></div>
     </div>
+    <div class="box violet mt"><div class="box-title">Brainrot</div><p>Pojem, nikoli diagnóza. Nálezy z neurobiologie závislosti na hrách a obecné internetové závislosti nelze bez ověření přenést na sociální sítě. Kritéria toxického účinku (expozice, mechanismus, příčinná souvislost) v použitých podkladech splněna nejsou.</p></div>
     <p class="footer-note">Přednáška 9: jedy v chemických laboratořích a případové studie průmyslových havárií.</p>
   </div>
 `);
 
-slide('zdroje','Zdroje', `
+slide('zdroje','Zdroje: literatura', `
   <div class="slide-inner">
     <p class="eyebrow">Závěr</p>
-    <h2 class="headline">Zdroje</h2>
+    <h2 class="headline">Zdroje (1/2): literatura</h2>
     <div class="sources">
       <h4>LITERATURA</h4>
+      <p>Linhart I.: <em>Toxikologie</em> – hlavní podklad k částem o mutagenezi a karcinogenezi (stadia karcinogeneze, iniciace, typy poškození DNA).</p>
       <p>Charejoo A., Arabfard M., Jafari A., Nourian Y. H. (2023): A complete, evidence-based review on novichok poisoning based on epidemiological aspects and clinical management. <em>Frontiers in Toxicology</em> 4:1004705.</p>
       <p>WHO (2000): Air Quality Guidelines for Europe, 2. vydání, kapitola 5.9 Polycyclic aromatic hydrocarbons – jednotkové riziko benzo[a]pyrenu.</p>
       <p>EFSA (2012): Scientific Opinion on the risk for public health related to the presence of mercury and methylmercury in food – TWI pro methylrtuť. WHO/JECFA (2023): 96. zasedání – přehodnocení aspartamu a potvrzení ADI.</p>
       <p>IARC Monographs, sv. 134 (2023): Aspartame. IARC Monographs, sv. 112 (2015): Glyphosate. IARC Monographs, sv. 114 (2015): Red meat and processed meat.</p>
       <p>ECHA, Výbor pro posuzování rizik (RAC): stanovisko ke klasifikaci glyfosátu, 2022.</p>
+      <p>Yousef A. M. F., Alshamy A., Tlili A., Metwally A. H. S. (2025): Demystifying the New Dilemma of Brain Rot in the Digital Era: A Review. <em>Brain Sciences</em> 15, 283. doi:10.3390/brainsci15030283 (rychlý přehled; zdroj též pro definici Oxford University Press, 2024, Brain Rot Named Oxford Word of the Year 2024).</p>
+      <p>Lakhan S. E. (2025): Hijacked by the Feed: Social Media Neuroengineering-Induced Digital Anhedonia. <em>Cureus</em> 17(4): e83256 (editorial, názorový text). doi:10.7759/cureus.83256</p>
+      <p>Tereshchenko S. Y. (2023): Neurobiological risk factors for problematic social media use as a specific form of Internet addiction: A narrative review. <em>World Journal of Psychiatry</em> 13(5): 160–173. doi:10.5498/wjp.v13.i5.160</p>
+    </div>
+  </div>
+`);
+
+slide('zdroje-data','Zdroje: data, databáze, obrázky', `
+  <div class="slide-inner">
+    <p class="eyebrow">Závěr</p>
+    <h2 class="headline">Zdroje (2/2): data, databáze, obrázky</h2>
+    <div class="sources">
       <h4>DATA A PRÁVNÍ PŘEDPISY</h4>
       <p>ČHMÚ: Znečištění ovzduší na území České republiky v roce 2024 (grafická ročenka) – překročení imisního limitu benzo[a]pyrenu a podíl lokálního vytápění na emisích.</p>
       <p>Směrnice 2004/107/ES a zákon č. 201/2012 Sb., o ochraně ovzduší – cílový imisní limit pro benzo[a]pyren.</p>
@@ -1941,7 +2555,7 @@ slide('zdroje','Zdroje', `
       <h4>DATABÁZE</h4>
       <p>PubChem: pubchem.ncbi.nlm.nih.gov · ECHA CHEM: chem.echa.europa.eu · IARC Monographs: monographs.iarc.who.int · ČHMÚ: info.chmi.cz</p>
       <h4>OBRÁZKY</h4>
-      <p>Strukturní vzorce bojových látek: PubChem (veřejná doména). Schéma metabolické aktivace hexanu: převzato z Linhart, <em>Toxikologie</em>. Muzeum nemoci Minamata: fotografie poskytnutá vyučující. Ostatní schémata: vlastní zpracování podle uvedených zdrojů.</p>
+      <p>Strukturní vzorce bojových látek: PubChem (veřejná doména). Schéma metabolické aktivace hexanu: převzato z Linhart, <em>Toxikologie</em>. Muzeum nemoci Minamata: fotografie poskytnutá vyučující. Schémata poškození DNA na slidech o iniciaci: vlastní zjednodušená zpracování. Ostatní schémata: vlastní zpracování podle uvedených zdrojů.</p>
     </div>
   </div>
 `);
