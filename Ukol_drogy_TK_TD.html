@@ -101,12 +101,13 @@
 
   /* lottery */
   .lottery-controls{ display:flex; gap:10px; align-items:center; margin-top:10px; flex-wrap:wrap; }
-  .lottery-groups{ display:grid; grid-template-columns:repeat(6,1fr); gap:10px; margin-top:18px; }
-  @media (max-width:900px){ .lottery-groups{ grid-template-columns:repeat(3,1fr); } }
+  .lottery-groups{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:18px; }
+  @media (max-width:900px){ .lottery-groups{ grid-template-columns:repeat(2,1fr); } }
   @media (max-width:560px){ .lottery-groups{ grid-template-columns:repeat(2,1fr); } }
   .lottery-group{ background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 10px; text-align:center; }
   .lottery-group h4{ font-family:var(--serif); font-size:17px; margin:0 0 8px 0; color:var(--tox-green-deep); }
-  .lottery-group .member{ font-family:var(--mono); font-size:19px; padding:5px 0; border-bottom:1px dashed var(--line); }
+  .lottery-group .mnum{ font-family:var(--mono); color:var(--tox-green-deep); margin-right:6px; }
+  .lottery-group .member{ font-size:18px; padding:5px 0; border-bottom:1px dashed var(--line); }
   .lottery-group .member:last-child{ border-bottom:none; }
 
   /* timers */
@@ -490,13 +491,8 @@ slide('hodnoceni','Hodnocení', `
 /* ================= 16. LOSOVACKA ================= */
 slide('losovacka','Losování skupin', `
   <div class="slide-inner">
-    <p class="eyebrow">Seminář 8. 12. — živé losování</p>
-    <h2 class="headline">Losování do 6 skupin po 5</h2>
-    <p class="body-text">Losování je navržené tak, aby každá skupina dostala přesně jednu látku z každé ze 6 tříd (opioidy, stimulancia, kanabinoidy, sedativa, halucinogeny, NPS) — konkrétní přiřazení je ale plně náhodné.</p>
-    <div class="lottery-controls">
-      <button class="btn" onclick="runLottery()">🎲 Losovat skupiny</button>
-      <button class="btn secondary" id="relotteryBtn" onclick="runLottery()" style="display:none;">Losovat znovu</button>
-    </div>
+    <p class="eyebrow">Seminář 8. 12. — rozdělení do skupin</p>
+    <h2 class="headline">Skupiny po 5 — usaďte se podle seznamu</h2>
     <div class="lottery-groups" id="lottery-groups"></div>
   </div>
 `);
@@ -559,6 +555,90 @@ slide('harmonogram-seminare','Harmonogram semináře 8. 12.', `
       <tr><td>82–90 min</td><td>shrnutí, odevzdání pracovních listů B a C</td></tr>
     </table>
  </div>
+`);
+
+/* ===== SKUPINA 1 ===== */
+slide('skupina-1','Skupina 1 — látky k prezentaci', `
+  <div class="slide-inner">
+    <p class="eyebrow">Seminář 8. 12. — krok D · prezentace</p>
+    <h2 class="headline">Skupina 1 — společně řešíte těchto 5 látek</h2>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px;">
+      <div class="card" style="border-left:5px solid #B9791E;"><div class="tag" style="border-color:#B9791E;color:#B9791E;">Stimulancia · č. 10</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Nikotin</h3></div>
+      <div class="card" style="border-left:5px solid #3E5C42;"><div class="tag" style="border-color:#3E5C42;color:#3E5C42;">Kanabinoidy · č. 14</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">AB-PINACA</h3></div>
+      <div class="card" style="border-left:5px solid #3A5A72;"><div class="tag" style="border-color:#3A5A72;color:#3A5A72;">Sedativa/hypnotika · č. 19</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Fenobarbital</h3></div>
+      <div class="card" style="border-left:5px solid #6E4B73;"><div class="tag" style="border-color:#6E4B73;color:#6E4B73;">Halucinogeny/disociativa · č. 23</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Ketamin</h3></div>
+      <div class="card" style="border-left:5px solid #8F5D14;"><div class="tag" style="border-color:#8F5D14;color:#8F5D14;">NPS/designer · č. 26</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Mefedron</h3></div>
+  </div>
+`);
+
+/* ===== SKUPINA 2 ===== */
+slide('skupina-2','Skupina 2 — látky k prezentaci', `
+  <div class="slide-inner">
+    <p class="eyebrow">Seminář 8. 12. — krok D · prezentace</p>
+    <h2 class="headline">Skupina 2 — společně řešíte těchto 5 látek</h2>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px;">
+      <div class="card" style="border-left:5px solid #9C3B2E;"><div class="tag" style="border-color:#9C3B2E;color:#9C3B2E;">Opioidy · č. 1</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Heroin (diacetylmorfin)</h3></div>
+      <div class="card" style="border-left:5px solid #3E5C42;"><div class="tag" style="border-color:#3E5C42;color:#3E5C42;">Kanabinoidy · č. 13</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">JWH-018 (Spice)</h3></div>
+      <div class="card" style="border-left:5px solid #3A5A72;"><div class="tag" style="border-color:#3A5A72;color:#3A5A72;">Sedativa/hypnotika · č. 16</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Diazepam</h3></div>
+      <div class="card" style="border-left:5px solid #6E4B73;"><div class="tag" style="border-color:#6E4B73;color:#6E4B73;">Halucinogeny/disociativa · č. 24</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">PCP (fencyklidin)</h3></div>
+      <div class="card" style="border-left:5px solid #8F5D14;"><div class="tag" style="border-color:#8F5D14;color:#8F5D14;">NPS/designer · č. 29</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">3-MeO-PCP</h3></div>
+  </div>
+`);
+
+/* ===== SKUPINA 3 ===== */
+slide('skupina-3','Skupina 3 — látky k prezentaci', `
+  <div class="slide-inner">
+    <p class="eyebrow">Seminář 8. 12. — krok D · prezentace</p>
+    <h2 class="headline">Skupina 3 — společně řešíte těchto 5 látek</h2>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px;">
+      <div class="card" style="border-left:5px solid #9C3B2E;"><div class="tag" style="border-color:#9C3B2E;color:#9C3B2E;">Opioidy · č. 4</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Metadon</h3></div>
+      <div class="card" style="border-left:5px solid #B9791E;"><div class="tag" style="border-color:#B9791E;color:#B9791E;">Stimulancia · č. 9</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Amfetamin</h3></div>
+      <div class="card" style="border-left:5px solid #3A5A72;"><div class="tag" style="border-color:#3A5A72;color:#3A5A72;">Sedativa/hypnotika · č. 18</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Zolpidem</h3></div>
+      <div class="card" style="border-left:5px solid #6E4B73;"><div class="tag" style="border-color:#6E4B73;color:#6E4B73;">Halucinogeny/disociativa · č. 22</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Psilocybin</h3></div>
+      <div class="card" style="border-left:5px solid #8F5D14;"><div class="tag" style="border-color:#8F5D14;color:#8F5D14;">NPS/designer · č. 27</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">2C-B</h3></div>
+  </div>
+`);
+
+/* ===== SKUPINA 4 ===== */
+slide('skupina-4','Skupina 4 — látky k prezentaci', `
+  <div class="slide-inner">
+    <p class="eyebrow">Seminář 8. 12. — krok D · prezentace</p>
+    <h2 class="headline">Skupina 4 — společně řešíte těchto 5 látek</h2>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px;">
+      <div class="card" style="border-left:5px solid #9C3B2E;"><div class="tag" style="border-color:#9C3B2E;color:#9C3B2E;">Opioidy · č. 5</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Oxykodon</h3></div>
+      <div class="card" style="border-left:5px solid #B9791E;"><div class="tag" style="border-color:#B9791E;color:#B9791E;">Stimulancia · č. 8</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">MDMA</h3></div>
+      <div class="card" style="border-left:5px solid #3E5C42;"><div class="tag" style="border-color:#3E5C42;color:#3E5C42;">Kanabinoidy · č. 12</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">HHC (hexahydrokanabinol)</h3></div>
+      <div class="card" style="border-left:5px solid #6E4B73;"><div class="tag" style="border-color:#6E4B73;color:#6E4B73;">Halucinogeny/disociativa · č. 25</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">DMT</h3></div>
+      <div class="card" style="border-left:5px solid #8F5D14;"><div class="tag" style="border-color:#8F5D14;color:#8F5D14;">NPS/designer · č. 28</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">25I-NBOMe</h3></div>
+  </div>
+`);
+
+/* ===== SKUPINA 5 ===== */
+slide('skupina-5','Skupina 5 — látky k prezentaci', `
+  <div class="slide-inner">
+    <p class="eyebrow">Seminář 8. 12. — krok D · prezentace</p>
+    <h2 class="headline">Skupina 5 — společně řešíte těchto 5 látek</h2>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px;">
+      <div class="card" style="border-left:5px solid #9C3B2E;"><div class="tag" style="border-color:#9C3B2E;color:#9C3B2E;">Opioidy · č. 2</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Fentanyl</h3></div>
+      <div class="card" style="border-left:5px solid #B9791E;"><div class="tag" style="border-color:#B9791E;color:#B9791E;">Stimulancia · č. 7</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Metamfetamin (pervitin)</h3></div>
+      <div class="card" style="border-left:5px solid #3E5C42;"><div class="tag" style="border-color:#3E5C42;color:#3E5C42;">Kanabinoidy · č. 15</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">CBD (kanabidiol)</h3></div>
+      <div class="card" style="border-left:5px solid #3A5A72;"><div class="tag" style="border-color:#3A5A72;color:#3A5A72;">Sedativa/hypnotika · č. 17</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">GHB</h3></div>
+      <div class="card" style="border-left:5px solid #8F5D14;"><div class="tag" style="border-color:#8F5D14;color:#8F5D14;">NPS/designer · č. 30</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">U-47700</h3></div>
+  </div>
+`);
+
+/* ===== SKUPINA 6 ===== */
+slide('skupina-6','Skupina 6 — látky k prezentaci', `
+  <div class="slide-inner">
+    <p class="eyebrow">Seminář 8. 12. — krok D · prezentace</p>
+    <h2 class="headline">Skupina 6 — společně řešíte těchto 5 látek</h2>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px;">
+      <div class="card" style="border-left:5px solid #9C3B2E;"><div class="tag" style="border-color:#9C3B2E;color:#9C3B2E;">Opioidy · č. 3</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Tramadol</h3></div>
+      <div class="card" style="border-left:5px solid #B9791E;"><div class="tag" style="border-color:#B9791E;color:#B9791E;">Stimulancia · č. 6</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Kokain</h3></div>
+      <div class="card" style="border-left:5px solid #3E5C42;"><div class="tag" style="border-color:#3E5C42;color:#3E5C42;">Kanabinoidy · č. 11</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">THC (Δ9-tetrahydrokanabinol)</h3></div>
+      <div class="card" style="border-left:5px solid #3A5A72;"><div class="tag" style="border-color:#3A5A72;color:#3A5A72;">Sedativa/hypnotika · č. 20</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">Alprazolam</h3></div>
+      <div class="card" style="border-left:5px solid #6E4B73;"><div class="tag" style="border-color:#6E4B73;color:#6E4B73;">Halucinogeny/disociativa · č. 21</div><h3 style="font-family:var(--serif);font-weight:400;font-size:24px;margin:4px 0 0 0;">LSD</h3></div>
+  </div>
 `);
 
 /* ================= 19. CLOSING ================= */
@@ -733,30 +813,23 @@ function initAssignGrid(){
 }
 
 /* ---- lottery ---- */
-function initLottery(){ /* nothing to pre-render */ }
+function initLottery(){ runLottery(); }
 function shuffle(arr){
   const a = arr.slice();
   for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; }
   return a;
 }
+const STUDENTS = ["Linda BONESCHOVÁ", "Josef DRNEK", "Ester DVOŘÁKOVÁ", "Tereza FUČÍKOVÁ", "Tereza GÁLISOVÁ", "Marika HEŘMANOVÁ", "Lukáš CHVOSTA", "Linda JEDLIČKOVÁ", "Markéta KELLEROVÁ", "Barbora KNEIFLOVÁ", "Tereza KOPÁČKOVÁ", "Kateřina KORNFELDOVÁ", "Zuzana KOSTOHRYZOVÁ", "Tomáš KUB", "Eliška KUKAČOVÁ", "Adéla KVÍTKOVÁ", "Vojtěch MIKEŠ", "Lucie PIŠÍNOVÁ", "Aneta PIVOŇKOVÁ", "Nikola SIDORJAKOVÁ", "Michal SOVIŠ", "Klára ŠAFRÁNOVÁ", "Adéla ŠEJVLOVÁ", "Aneta ŠOPKOVÁ", "Lucie ŠTEFÁNKOVÁ", "Markéta ŠTVÁNOVÁ", "Martina ŠUPKOVÁ", "Šimon ŠVÁB", "Magdalena VALOVÁ", "Jakub VÍTŮ"];
+const LOTTERY_GROUPS = [[19,26,10,14,23],[16,13,1,24,29],[9,18,4,22,27],[8,28,25,5,12],[30,7,17,15,2],[20,6,21,3,11]];
 function runLottery(){
-  const classes = {};
-  SUBSTANCES.forEach(s=>{ (classes[s.cls] = classes[s.cls]||[]).push(s.num); });
-  const classNames = Object.keys(classes);
-  const shuffled = classNames.map(c => shuffle(classes[c]));
-  const groups = [[],[],[],[],[],[]];
-  for(let g=0; g<6; g++){
-    for(let c=0; c<shuffled.length; c++){ groups[g].push(shuffled[c][g]); }
-  }
   const wrap = document.getElementById('lottery-groups');
   wrap.innerHTML = '';
-  groups.forEach((members,i)=>{
+  LOTTERY_GROUPS.forEach((members,i)=>{
     const div = document.createElement('div');
     div.className = 'lottery-group';
-    div.innerHTML = `<h4>Skupina ${i+1}</h4>` + members.map(n=>`<div class="member">${n}</div>`).join('');
+    div.innerHTML = `<h4>Skupina ${i+1}</h4>` + members.map(n=>`<div class="member"><span class="mnum">${n}</span> ${STUDENTS[n-1]}</div>`).join('');
     wrap.appendChild(div);
   });
-  document.getElementById('relotteryBtn').style.display = 'inline-flex';
 }
 
 /* ---- timers ---- */
